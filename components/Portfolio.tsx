@@ -36,9 +36,9 @@ const Portfolio: React.FC<PortfolioProps> = ({ content }) => {
                                 </h3>
                             </div>
                             <div className="relative">
-                                <div className="absolute top-0 bottom-0 left-0 w-16 md:w-32 z-10 bg-gradient-to-r from-[#050505] to-transparent"></div>
+                                <div className="absolute top-0 bottom-0 left-0 w-6 md:w-14 z-10 pointer-events-none bg-gradient-to-r from-[#050505] to-transparent"></div>
                                 <PortfolioMarquee items={categoryItems} onCardClick={(id) => setSelectedVideo(id)} />
-                                <div className="absolute top-0 bottom-0 right-0 w-16 md:w-32 z-10 bg-gradient-to-l from-[#050505] to-transparent"></div>
+                                <div className="absolute top-0 bottom-0 right-0 w-6 md:w-14 z-10 pointer-events-none bg-gradient-to-l from-[#050505] to-transparent"></div>
                             </div>
                         </div>
                     );

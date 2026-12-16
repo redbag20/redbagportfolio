@@ -39,13 +39,16 @@ const VideoCard: React.FC<{ item: PortfolioItem; onClick: () => void }> = ({ ite
                         alt={item.title}
                         className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:scale-110"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <div className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-black/95 via-black/60 to-transparent pointer-events-none"></div>
                     <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-20">
                         <div className="w-16 h-16 bg-red-600/70 backdrop-blur-sm rounded-full flex items-center justify-center text-white border border-white/20">
                             <svg className="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"></path></svg>
                         </div>
                     </div>
-                    <div className="absolute bottom-0 left-0 right-0 p-4 z-20">
+                    <div
+                        className="absolute bottom-0 left-0 right-0 p-4 z-20"
+                        style={{ textShadow: '0 2px 10px rgba(0, 0, 0, 0.95), 0 1px 3px rgba(0, 0, 0, 0.95)' }}
+                    >
                         <h3 className="text-white font-bold text-lg truncate">{item.title}</h3>
                         <p className="text-red-400 text-sm font-medium">{item.role}</p>
                     </div>
@@ -162,7 +165,7 @@ const PortfolioMarquee: React.FC<PortfolioMarqueeProps> = ({ items, onCardClick 
             <button
                 onClick={() => handleNavClick('left')}
                 aria-label="Scroll left"
-                className="absolute top-1/2 -translate-y-1/2 left-0 z-20 p-4 bg-black/40 rounded-full text-white transition-all duration-300 hover:bg-black/70 disabled:opacity-0 disabled:cursor-not-allowed transform opacity-0 group-hover/marquee:opacity-100 -translate-x-6"
+                className="absolute top-1/2 -translate-y-1/2 left-3 md:left-5 z-20 p-4 bg-black/50 rounded-full text-white transition-all duration-300 hover:bg-black/80 disabled:opacity-0 disabled:cursor-not-allowed opacity-0 group-hover/marquee:opacity-100"
                 disabled={!canScrollLeft}
             >
                 <LeftArrowIcon />
@@ -175,7 +178,7 @@ const PortfolioMarquee: React.FC<PortfolioMarqueeProps> = ({ items, onCardClick 
                 onMouseUp={handleMouseUp}
                 onMouseMove={handleMouseMove}
                 onClickCapture={handleCaptureClick}
-                className="flex overflow-x-auto py-2 snap-x snap-mandatory no-scrollbar cursor-grab active:cursor-grabbing"
+                className="flex overflow-x-auto py-2 px-8 md:px-20 scroll-px-8 md:scroll-px-20 snap-x snap-mandatory no-scrollbar cursor-grab active:cursor-grabbing"
             >
                 {items.map((item, index) => (
                     <div className="snap-start" key={`${item.id}-${index}`}>
@@ -190,7 +193,7 @@ const PortfolioMarquee: React.FC<PortfolioMarqueeProps> = ({ items, onCardClick 
             <button
                 onClick={() => handleNavClick('right')}
                 aria-label="Scroll right"
-                className="absolute top-1/2 -translate-y-1/2 right-0 z-20 p-4 bg-black/40 rounded-full text-white transition-all duration-300 hover:bg-black/70 disabled:opacity-0 disabled:cursor-not-allowed transform opacity-0 group-hover/marquee:opacity-100 translate-x-6"
+                className="absolute top-1/2 -translate-y-1/2 right-3 md:right-5 z-20 p-4 bg-black/50 rounded-full text-white transition-all duration-300 hover:bg-black/80 disabled:opacity-0 disabled:cursor-not-allowed opacity-0 group-hover/marquee:opacity-100"
                 disabled={!canScrollRight}
             >
                 <RightArrowIcon />
