@@ -16,8 +16,8 @@ const portfolioItems: PortfolioItem[] = [
     { id: 28, category: '오리지널 및 개인 프로젝트', image: 'https://picsum.photos/seed/oproj4/500/500', title: 'Karol G - La Vida Es Una [Division One & Red Bag Remix]', role: 'Remix', date: '2023.09', youtubeId: '9O_60zzt5mc' },
 
     // 보컬 디렉팅 및 믹스마스터링
-    { id: 57, category: '보컬 디렉팅 및 믹스마스터링', image: 'https://picsum.photos/seed/vdmix15/500/500', title: '양도끼 : God knows... cover', role: 'Vocal Mix/Master', date: '2026.12', youtubeId: 'OQamh8LHY6k' },
-    { id: 56, category: '보컬 디렉팅 및 믹스마스터링', image: 'https://picsum.photos/seed/vdmix14/500/500', title: '마젯 - 홍련화 cover', role: 'Vocal Mix/Master', date: '2026.12', youtubeId: 'y2aLIsBJjsc' },
+    { id: 57, category: '보컬 디렉팅 및 믹스마스터링', image: 'https://picsum.photos/seed/vdmix15/500/500', title: '양도끼 - God knows... COVER', role: 'Vocal Mix/Master', date: '2026.12', youtubeId: 'OQamh8LHY6k' },
+    { id: 56, category: '보컬 디렉팅 및 믹스마스터링', image: 'https://picsum.photos/seed/vdmix14/500/500', title: '마젯 - 홍련화 COVER', role: 'Vocal Mix/Master', date: '2026.12', youtubeId: 'y2aLIsBJjsc' },
     { id: 53, category: '보컬 디렉팅 및 믹스마스터링', image: 'https://picsum.photos/seed/vdmix13/500/500', title: 'ICONIC BY MISTAKE - LE SSERAFIM x ILLIT x KATSEYE | Cover by. 에냐', role: 'Vocal Mix/Master', date: '2026.11', youtubeId: 'wismWTUJgWA' },
     { id: 50, category: '보컬 디렉팅 및 믹스마스터링', image: 'https://picsum.photos/seed/vdmix10/500/500', title: '【독쥐】윤하 - 오르트구름 COVER', role: 'Vocal Mix/Master', date: '2024', youtubeId: 'VjQF5pyAMzM' },
     { id: 51, category: '보컬 디렉팅 및 믹스마스터링', image: 'https://picsum.photos/seed/vdmix11/500/500', title: '【독쥐】경서 - 밤하늘의 별을 COVER', role: 'Vocal Mix/Master', date: '2024', youtubeId: '4QoHyyEGZBo' },
