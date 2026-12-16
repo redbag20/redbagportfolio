@@ -31,6 +31,9 @@ const portfolioItems: PortfolioItem[] = [
     { id: 30, category: '보컬 디렉팅 및 믹스마스터링', image: 'https://picsum.photos/seed/vdmix1/500/500', title: '독쥐 - Be I 보컬 디렉팅 및 믹스 마스터링 (라온 Office 협업)', role: 'Vocal Directing, Mix/Master', date: '2024.06', youtubeId: 'QUFznPj7bak' },
     { id: 37, category: '보컬 디렉팅 및 믹스마스터링', image: 'https://picsum.photos/seed/vdmix8/500/500', title: '라온 Office 협업 / 보컬 디렉팅 ', role: 'Vocal Directing', date: '2024.07', youtubeId: 'dI3myyT-Uwg' },
 
+    // 게임 사운드 프로젝트
+    { id: 58, category: '게임 사운드 프로젝트', image: 'https://picsum.photos/seed/game1/500/500', title: '냥줍일기 게임 사운드 디자인 및 BGM 총괄 제작', role: 'Sound Design & BGM', date: '2026.10', youtubeId: 'Oyc_fiSEip4' },
+
     // 라이브 사운드 오퍼레이팅
     { id: 47, category: '라이브 사운드 오퍼레이팅', image: 'https://picsum.photos/seed/live_mc5/500/500', title: '네이버 본사 모션캡쳐 스튜디오 현장 음향 총괄', role: 'Studio Sound Operating', date: '2024', youtubeId: 'YKB4bRTwsWA' },
     { id: 46, category: '라이브 사운드 오퍼레이팅', image: 'https://picsum.photos/seed/live_mc4/500/500', title: '하로하 X 모구구 노래 컨텐츠 모션캡쳐 스튜디오 라이브 음향 오퍼레이팅', role: 'Studio Sound Operating', date: '2024', youtubeId: 'k9VhhC1APhk' },
@@ -130,6 +133,7 @@ export const content: Record<Language, any> = {
                 '오리지널 및 개인 프로젝트': '오리지널 및 개인 프로젝트',
                 '보컬 디렉팅 및 믹스마스터링': '보컬 디렉팅 및 믹스 마스터링',
                 '믹스마스터': '믹스 & 마스터링',
+                '게임 사운드 프로젝트': '게임 사운드 프로젝트',
                 '라이브 사운드 오퍼레이팅': '라이브 사운드 오퍼레이팅',
                 '상업음악': 'BGM / 사운드 디자인',
             },
@@ -271,6 +275,7 @@ export const content: Record<Language, any> = {
                 '오리지널 및 개인 프로젝트': 'Original & Personal Projects',
                 '보컬 디렉팅 및 믹스마스터링': 'Vocal Directing & Mix/Mastering',
                 '믹스마스터': 'Mix & Mastering',
+                '게임 사운드 프로젝트': 'Game Sound Projects',
                 '라이브 사운드 오퍼레이팅': 'Live Sound Operating',
                 '상업음악': 'BGM / Sound Design',
             },
