@@ -4,6 +4,7 @@ import azImg from './images/az.png';
 
 const portfolioItems: PortfolioItem[] = [
     // 오리지널 및 개인 프로젝트
+    { id: 55, category: '오리지널 및 개인 프로젝트', image: 'https://picsum.photos/seed/oproj10/500/500', title: 'Metamorphster feat. Kasane Teto', role: 'Original Song', date: '2026.12', youtubeId: 'nMmrdlVu-d8' },
     { id: 54, category: '오리지널 및 개인 프로젝트', image: 'https://picsum.photos/seed/oproj9/500/500', title: '열애발각중 REMIX [ 熱愛発覚中 ]｜【 AZ 】COVER', role: 'Remix', date: '2026.11', youtubeId: 'Xr1cDyR4dDg' },
     { id: 49, category: '오리지널 및 개인 프로젝트', image: 'https://picsum.photos/seed/oproj8/500/500', title: '【독쥐】\'Promise Way\' Official MV (concert ver)', role: 'Original Song', date: '2024', youtubeId: 'Q8xux7o2V5M' },
     { id: 42, category: '오리지널 및 개인 프로젝트', image: 'https://picsum.photos/seed/oproj7/500/500', title: 'Splatoon - Bomb Rush Blush [ Red Bag Remix ] feat. Kilo & Penta', role: 'Remix', date: '2026.04', youtubeId: 'MYXAUL9zod0' },
