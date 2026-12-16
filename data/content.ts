@@ -61,7 +61,6 @@ const portfolioItems: PortfolioItem[] = [
 const clients: Client[] = [
     { name: 'Scon', logo: 'https://pbs.twimg.com/profile_images/1125269004904361984/X3pQ3wFU_400x400.jpg' },
     { name: 'Jeonghwa Arts University', logo: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE8-rveK58-1enSiGDsrQcgsvN9wOnySKbFw&s' },
-    { name: 'Eastgames', logo: 'https://image.rocketpunch.com/company/17405/estgames_logo_1750052791.png' },
     { name: 'LAON OFFICE', logo: 'https://pbs.twimg.com/profile_images/1871266456740265984/kRkcI3OG_400x400.jpg' },
     { name: 'MINGLE STUDIO', logo: 'https://pbs.twimg.com/profile_images/1952981954422550528/oL-hwEcv_400x400.jpg' },
     { name: 'Seoul Popcon', logo: 'https://cdn.imweb.me/thumbnail/20211108/71d3548116207.gif' },
